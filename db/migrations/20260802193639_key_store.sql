@@ -1,0 +1,8 @@
+-- CREATE TABLE IF NOT EXISTS key_store (
+--     id           BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+--     uid          TEXT NOT NULL UNIQUE,
+--     device_id    TEXT NOT NULL UNIQUE,
+--     public_key   TEXT NOT NULL UNIQUE,
+--     created_at   TIMESTAMPTZ NOT NULL DEFAULT now(),
+--     updated_at   TIMESTAMPTZ NOT NULL DEFAULT now()
+-- );

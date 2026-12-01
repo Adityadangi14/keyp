@@ -1,0 +1,3 @@
+for creating timestamp based migration files
+
+* touch db/migrations/$(date -u +%Y%m%d%H%M%S)_create_users.sql
